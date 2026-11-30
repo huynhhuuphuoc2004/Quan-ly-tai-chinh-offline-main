@@ -1,0 +1,83 @@
+# === Flutter / Dart ===
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# === Dependencies ===
+.pub-cache/
+.pub/
+
+# === Isar Database (local data) ===
+*.isar
+*.isar.lock
+default.isar
+
+# === IDE ===
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.atom/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Generated files ===
+*.g.dart
+*.freezed.dart
+
+# === Android ===
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/debug
+android/app/profile
+android/app/release
+*.jks
+*.keystore
+
+# === iOS ===
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/.last_build_id
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+**/ios/Flutter/.last_build_id
+
+# === Windows ===
+build/windows/
+
+# === Miscellaneous ===
+*.class
+*.log
+*.pyc
+*.swp
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# === Documentation ===
+**/doc/api/
+
+# === Coverage ===
+/coverage/
+
+# === Symbolication ===
+app.*.symbols
+
+# === Obfuscation ===
+app.*.map.json
+
+# === Security & API Keys ===
+google-services.json
+GoogleService-Info.plist
+*.env
+
+.mcp.json
